@@ -30,7 +30,7 @@ Explore your favourite Pokémon using the PokéAPI.
 
 ## 🌐 Live Website
 
-🚀 [Click Here to Visit Pokémon Explorer](http://127.0.0.1:5500/)
+🚀 [Click Here to Visit Pokémon Explorer](https://jagjodhnarula-ux.github.io/-Pok-mon-Explorer/)
 
 ## 💻 GitHub Repository
 
