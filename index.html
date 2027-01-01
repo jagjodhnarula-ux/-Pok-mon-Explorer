@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pokémon Explorer</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>⚡ Pokémon Explorer</h1>
+        <p>Explore your favourite Pokémon!</p>
+    </header>
+
+    <main>
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="🔍 Search Pokémon by name..."
+            >
+
+            <select id="typeFilter">
+                <option value="all">🌍 All Types</option>
+                <option value="fire">🔥 Fire</option>
+                <option value="water">💧 Water</option>
+                <option value="flying">🪽 Flying (Air)</option>
+                <option value="electric">⚡ Electric</option>
+                <option value="poison">☠️ Poison (Smoke)</option>
+                <option value="rock">🪨 Rock</option>
+                <option value="grass">🍃 Grass (Leaf)</option>
+            </select>
+
+            <button id="searchBtn">Search</button>
+
+        </div>
+
+        <p id="message">Loading Pokémon...</p>
+
+        <section
+            id="pokemonContainer"
+            class="pokemon-grid">
+        </section>
+
+        <button id="loadMore">
+            ➕ Load More Pokémon
+        </button>
+
+    </main>
+
+    <footer>
+        <p>Made with ❤️ using HTML, CSS, JavaScript & PokéAPI</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
